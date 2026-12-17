@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Joel David 👋
 
-<!--
-**Daveside9/Daveside9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python | Django | React Developer
 
-Here are some ideas to get you started:
+I'm a software developer interested in building practical, scalable and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with backend technologies, frontend integration and solving real-world software problems.
+
+## 🚀 Technical Skills
+
+- Python
+- Django
+- Django REST Framework
+- React.js
+- REST API Integration
+- HTML & CSS
+- JavaScript
+- Git & GitHub
+- Website Troubleshooting
+
+## 💻 What I Can Do
+
+- Build web applications using Django.
+- Develop responsive frontend interfaces.
+- Connect React frontends to Django backends.
+- Integrate REST APIs.
+- Troubleshoot and fix website bugs.
+- Test web applications.
+
+## 📌 Featured Projects
+
+Check out my repositories for projects and experiments.
+
+- WASTEFLOW
+- Python Projects
+- Web Development Projects
+
+## 🤝 Let's Connect
+
+GitHub: https://github.com/Daveside9
+
+I'm interested in collaborating on meaningful software projects and learning from other developers.
+
+**Building solutions, one project at a time.**
